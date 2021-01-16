@@ -25,7 +25,7 @@ AUTOMATIC ITEM DISPENSING MACHINE
             at which point a counterweight snapped the lever up and turned off the valve.
           * The coin operated machines that dispensed tobacco were being operated as early as 1615,in the taverns of England.
             The machine was portable and was made of brass.
-          * "Richard carlile" devised a newspaper dispensing machine for the dissemination of banned works in 1822.
+          * "Richard Carlile" devised a newspaper dispensing machine for the dissemination of banned works in 1822.
 
     MODERN AIDM(AUTOMATED ITEM DISPENSING MACHINES)
        
@@ -40,7 +40,7 @@ AUTOMATIC ITEM DISPENSING MACHINE
          * In the recent COVID-19 pandemic time the most widely used automatic item dispensing machine was the 
            "Automatic Hand Sanitizer Dispensing Machine" which reduced the fear of the people by automatically dispensing the sanitizer.
       
-
+          
 
 
 
