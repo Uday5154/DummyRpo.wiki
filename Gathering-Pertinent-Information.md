@@ -30,8 +30,9 @@ AUTOMATIC ITEM DISPENSING MACHINE
     MODERN AIDM(AUTOMATED ITEM DISPENSING MACHINES)
        
           1] AUTOMATIC TOOTHPASTE DISPENSER.
-          2] SOAP DISPENSER. 
-          3] HAND SANITIZER DISPENSER.
+          2] AUTOMATIC NUTS DISPENSER.
+          3] AUTOMATIC KEY DISPENSER. 
+          3] AUTOMATIC HAND SANITIZER DISPENSER.
 
           * Dispensing machines are also used in medical processes 
          1] Hearing Aid Dispenser:- An entity that sells hearing aid.
