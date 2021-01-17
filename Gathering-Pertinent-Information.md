@@ -39,6 +39,7 @@ AUTOMATIC ITEM DISPENSING MACHINE
 
          * In the recent COVID-19 pandemic time the most widely used automatic item dispensing machine was the 
            "Automatic Hand Sanitizer Dispensing Machine" which reduced the fear of the people by automatically dispensing the sanitizer.
+![Sanitizer Dispenser](https://www.google.com/url?sa=i&url=https%3A%2F%2Fcircuitdigest.com%2Fmicrocontroller-projects%2Fautomatic-hand-sanitizer-dispenser-with-covid19-live-updates&psig=AOvVaw3-xnfPrzfIeY9iJMuie9gS&ust=1610949695909000&source=images&cd=vfe&ved=0CAIQjRxqFwoTCNDjpralou4CFQAAAAAdAAAAABAN)
   
     
       
