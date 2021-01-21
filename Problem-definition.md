@@ -3,7 +3,7 @@
 
  |Sl no | Questions | Answer | Objective | Function | Constraint |
  |------|-----------|--------|-----------|----------|------------|
- |1| should the machine be portable or fixed at a p0int | portable | O | |  |
+ |1| should the machine be portable or fixed at a point | portable | O | |  |
  |2| what should the size of machine required? | 2x8x6 | | | C |
  |3| should the machine automatic or manual | automatic | O | | |
  |4| what should be the maximum weight of machine |less than 4 kgs | | | C |
