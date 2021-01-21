@@ -1,0 +1,1 @@
+Design a automatic dispensing machine such that the machine should be portable.It should be automatic.It should have digital display.Should it have nuts reader and it must notify the user through email.The size of the machine should not exceed 2*8*6 
