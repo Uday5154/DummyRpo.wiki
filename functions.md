@@ -1,7 +1,6 @@
 # 2.Conceptual Design and product Architecture
 ## 2.1 Establishing functions
 |Sl.No||Functions|
-|------||--------|
 |1|sense nuts|
 |2|Differentiate the nuts based on size|
 |3|storing the nuts based on its size|
