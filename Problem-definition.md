@@ -46,6 +46,6 @@ Design a automatic dispensing machine, machine should be portable , it should be
 |6|Non toxic material|
 ### problem defination version 1.2:-
 
-Design aautomatic dispensing machine ,the should be portable ,it should be hygienic and user friendly.machine should not exceed the size,shouid not exceed the weight 4kg ,able to dispense 10 nuts at atime, budget to build should not exceed Rs.4000 ,machine should have recent compatiable unique design machine should be non toxic.it should able to send notification and it differentiate the based on its size machine not dispense damaged nuts , it should able to indicate wheather the machine is on or off 
+Design aautomatic dispensing machine ,the should be portable ,it should be hygienic and user friendly.machine should not exceed the size,should not exceed the weight 4kg ,able to dispense 10 nuts at atime, budget to build should not exceed Rs.4000 ,machine should have recent compatiable unique design machine should be non toxic.it should able to send notification and it differentiate the based on its size machine not dispense damaged nuts , it should able to indicate wheather the machine is on or off. 
                                      
       
